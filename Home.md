@@ -52,3 +52,16 @@
 1. 阅读lean/future/read.me文档
 2. 阅读Futures/Market Hours
 3. 初步数据预处理
+
+# 今日工作预期 - 2025年2月25日
+
+## 预期完成事项：
+
+1. 继续阅读lean文档
+2. algorithm的initialize部分
+
+## 工作总结：
+- 后续安排：
+- 解决github传输数据慢的问题
+- 构建universe并设置参数
+- 继续研究writing algorithms文档
